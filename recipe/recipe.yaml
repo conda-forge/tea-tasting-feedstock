@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: tea-tasting
-  version: "2.0.0"
+  version: "3.0.0"
   python_min: "3.12"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/tea_tasting-${{ version }}.tar.gz
-  sha256: ff43538d217b38ff0cc9b929f503839ce65458574d945adea4470590f727f706
+  sha256: f549c466246a8926a1e73cc3f869de68c3379a37ae2d39b0f14b77896f28cf82
 
 build:
   number: 0
@@ -25,7 +25,8 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - narwhals >=2.8
+    - sqlglot >=27.18
+    - narwhals >=2.23
     - numpy >=2.1
     - pyarrow >=17
     - scipy >=1.15
